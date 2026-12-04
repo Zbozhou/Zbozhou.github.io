@@ -12,7 +12,7 @@ I am a Ph.D. candidate at Fudan University under the supervision of Prof. [Li Zh
 
 ## Research Interests
 
-- My current research focuses on **agentic robotics** and **humanoid robots**.
+- My current research focuses on **robot foundation models**, **agentic robotics**, and **humanoid robots**.
 - More broadly, I am interested in robotics, embodied AI, and autonomous driving.
 
 I welcome [discussions on these topics](mailto:bozhouzhang2023@163.com).
