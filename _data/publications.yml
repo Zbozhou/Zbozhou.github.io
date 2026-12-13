@@ -5,8 +5,8 @@ robotics:
     conference_short: ICML 2026
     conference: International Conference on Machine Learning
     pdf: https://arxiv.org/abs/2605.12167
-    code: https://github.com/LogosRoboticsGroup/MoLA
-    page: https://logosroboticsgroup.github.io/MoLA/
+    code: https://github.com/LogosIntelligenceLab/MoLA
+    page: https://logosintelligencelab.github.io/MoLA/
     image: assets/img/zbz/2026icml_mola.PNG
     image_width: 1219
     image_height: 659
@@ -16,7 +16,7 @@ robotics:
     conference_short: ICLR 2026
     conference: International Conference on Learning Representations
     pdf: https://arxiv.org/abs/2604.16391
-    code: https://github.com/LogosRoboticsGroup/DeFi
+    code: https://github.com/LogosIntelligenceLab/DeFi
     image: assets/img/zbz/2026iclr_defi.png
     image_width: 2264
     image_height: 1078
@@ -37,6 +37,7 @@ autonomous_driving:
     conference_short: CVPR Findings 2026
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition
     pdf: https://arxiv.org/abs/2605.07195
+    code: https://github.com/LogosIntelligenceLab/ForeSight
     image: assets/img/zbz/2026cvpr_foresight.png
     image_width: 1457
     image_height: 703
@@ -46,7 +47,7 @@ autonomous_driving:
     conference_short: ICRA 2026
     conference: IEEE International Conference on Robotics and Automation
     pdf: https://arxiv.org/abs/2508.11492
-    code: https://github.com/fudan-zvg/Polaris
+    code: https://github.com/LogosIntelligenceLab/Polaris
     image: assets/img/zbz/2026icra_polaris.png
     image_width: 1783
     image_height: 1029
@@ -56,7 +57,7 @@ autonomous_driving:
     conference_short: ICRA 2026
     conference: IEEE International Conference on Robotics and Automation
     pdf: https://arxiv.org/abs/2508.11428
-    code: https://github.com/fudan-zvg/ImagiDrive
+    code: https://github.com/LogosIntelligenceLab/ImagiDrive
     image: assets/img/zbz/2026icra_imagidrive.png
     image_width: 1282
     image_height: 666
@@ -66,7 +67,7 @@ autonomous_driving:
     conference_short: AAAI 2026
     conference: Annual AAAI Conference on Artificial Intelligence
     pdf: https://arxiv.org/abs/2508.11488
-    code: https://github.com/LogosRoboticsGroup/VeteranAD
+    code: https://github.com/LogosIntelligenceLab/VeteranAD
     image: assets/img/zbz/2026aaai_veteranad.png
     image_width: 1763
     image_height: 889
@@ -76,7 +77,7 @@ autonomous_driving:
     conference_short: NeurIPS 2025
     conference: Annual Conference on Neural Information Processing Systems
     pdf: https://arxiv.org/abs/2510.11092
-    code: https://github.com/LogosRoboticsGroup/SeerDrive
+    code: https://github.com/LogosIntelligenceLab/SeerDrive
     image: assets/img/zbz/2025nips_seerdrive.PNG
     image_width: 1009
     image_height: 617
@@ -86,7 +87,7 @@ autonomous_driving:
     conference_short: IEEE TPAMI 2025
     conference: IEEE Transactions on Pattern Analysis and Machine Intelligence
     pdf: https://ieeexplore.ieee.org/abstract/document/11175545
-    code: https://github.com/fudan-zvg/RoadNet
+    code: https://github.com/LogosIntelligenceLab/RoadNet
     image: assets/img/zbz/2025pami_roadnet.png
     image_width: 5668
     image_height: 3476
@@ -96,7 +97,7 @@ autonomous_driving:
     conference_short: CVPR 2025
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition
     pdf: https://arxiv.org/abs/2503.14182
-    code: https://github.com/fudan-zvg/BridgeAD
+    code: https://github.com/LogosIntelligenceLab/BridgeAD
     image: assets/img/zbz/2025cvpr_bridgead.PNG
     image_width: 1237
     image_height: 691
@@ -106,7 +107,7 @@ autonomous_driving:
     conference_short: NeurIPS 2024
     conference: Annual Conference on Neural Information Processing Systems
     pdf: https://arxiv.org/abs/2410.06007
-    code: https://github.com/fudan-zvg/RealMotion
+    code: https://github.com/LogosIntelligenceLab/RealMotion
     image: assets/img/zbz/2024neurips_realmotion.PNG
     image_width: 1335
     image_height: 641
@@ -116,7 +117,7 @@ autonomous_driving:
     conference_short: NeurIPS 2024
     conference: Annual Conference on Neural Information Processing Systems
     pdf: https://arxiv.org/abs/2410.05982
-    code: https://github.com/fudan-zvg/DeMo
+    code: https://github.com/LogosIntelligenceLab/DeMo
     image: assets/img/zbz/2024neurips_demo.PNG
     image_width: 1334
     image_height: 428
@@ -129,7 +130,6 @@ preprint:
     conference_short: arXiv 2610
     conference: arXiv 2610.29264
     pdf: https://arxiv.org/abs/2610.29264
-    code: https://github.com/LogosIntelligenceLab/TIDE
     page: https://logosintelligencelab.github.io/TIDE/
     image: assets/img/zbz/2026arxiv_tide.png
     image_width: 2400
@@ -141,8 +141,8 @@ preprint:
     conference_short: arXiv 2610
     conference: arXiv 2610.13117
     pdf: https://arxiv.org/abs/2610.13117
-    code: https://github.com/LogosRoboticsGroup/FDM
-    page: https://logosroboticsgroup.github.io/FDM/
+    code: https://github.com/LogosIntelligenceLab/FDM
+    page: https://logosintelligencelab.github.io/FDM/
     image: assets/img/zbz/2026arxiv_fdm.png
     image_width: 1871
     image_height: 832
@@ -173,7 +173,7 @@ preprint:
     conference_short: arXiv 2507
     conference: arXiv 2507.17342
     pdf: https://arxiv.org/abs/2507.17342
-    code: https://github.com/fudan-zvg/DeMo
+    code: https://github.com/LogosIntelligenceLab/DeMo
     image: assets/img/zbz/2025arxiv_demoplus.png
     image_width: 6098
     image_height: 2033
