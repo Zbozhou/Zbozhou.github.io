@@ -124,6 +124,17 @@ autonomous_driving:
 
 preprint:
 
+  - title: 'Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation'
+    area: robotics
+    authors: Yajie Li*, <strong>Bozhou Zhang</strong>*, Chun Gu, Xiaofei Wei, Nan Song, Xiatian Zhu, Li Zhang
+    conference_short: arXiv 2612
+    conference: arXiv 2612.23828
+    pdf: https://arxiv.org/abs/2612.23828
+    page: https://logosintelligencelab.github.io/DAWN/
+    image: assets/img/zbz/2026arxiv_dawn.png
+    image_width: 2400
+    image_height: 915
+
   - title: 'Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation'
     area: robotics
     authors: Chun Gu*, Xiaofei Wei*, Yiming Chen, <strong>Bozhou Zhang</strong>, Juntong Zhang, Xiatian Zhu, Li Zhang
