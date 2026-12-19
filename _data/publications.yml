@@ -130,6 +130,7 @@ preprint:
     conference_short: arXiv 2612
     conference: arXiv 2612.23828
     pdf: https://arxiv.org/abs/2612.23828
+    code: https://github.com/LogosIntelligenceLab/DAWN/tree/main
     page: https://logosintelligencelab.github.io/DAWN/
     image: assets/img/zbz/2026arxiv_dawn.png
     image_width: 2400
